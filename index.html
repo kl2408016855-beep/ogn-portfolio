@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OGN Portfolio | Team</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #0f0f0f !important; }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes pulse-red {
+            0% { box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(220, 53, 69, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(220, 53, 69, 0); }
+        }
+        .fade-in-element {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        .hero-section { background: radial-gradient(circle at top, #2c0b0e 0%, #0f0f0f 100%); padding: 80px 0; text-align: center; color: white; border-bottom: 2px solid #dc3545; }
+        .member-card { transition: all 0.3s ease; cursor: pointer; border: 1px solid #333; background: #1a1a1a; overflow: hidden; }
+        .member-card:hover { transform: translateY(-10px); border-color: #dc3545; box-shadow: 0 10px 30px rgba(220, 53, 69, 0.3); }
+        .member-img { height: 200px; background: #343a40; color: #adb5bd; display: flex; align-items: center; justify-content: center; border-bottom: 1px solid #495057; overflow: hidden; }
+        .member-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+        .member-card:hover .member-img img { transform: scale(1.1); }
+        .btn-pulse { animation: pulse-red 2s infinite; }
+    </style>
+</head>
+<body class="fade-in-element bg-dark text-white">
+
+    <nav class="navbar navbar-dark bg-black border-bottom border-secondary p-3 sticky-top">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <div class="border border-danger p-1 d-flex align-items-center justify-content-center" style="height: 50px; width: 100px; background: white;">
+                <img src="images/logo.jpg" alt="UPTM Logo" style="max-height: 100%; max-width: 100%; object-fit: contain;">
+            </div>
+            <h1 class="h4 m-0 tracking-widest text-uppercase fw-bold">OGN <span class="text-danger">Portfolio</span></h1>
+            <div style="width: 80px;"></div> </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="bg-danger text-white p-4 mb-4 border-0 d-inline-block px-5 shadow"><strong>AIM TO THE HIGHEST PERFORMANCE</strong></div>
+            <div class="bg-dark p-3 border border-secondary mx-auto shadow" style="max-width: 700px;">
+                <h5>OGN Development Team</h5>
+                <p class="text-light">Building modern, scalable, and user-focused web solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="container my-5">
+        <div class="row g-4 justify-content-center px-2">
+            <div class="col-6 col-md-2">
+                <a href="details.html?user=naim" class="text-decoration-none text-white">
+                    <div class="card member-card text-center h-100">
+                        <div class="member-img"><img src="images/naim.jpeg" alt="Naim"></div>
+                        <div class="card-footer bg-white border-0 text-dark"><strong>NAIM</strong></div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-6 col-md-2">
+                <a href="details.html?user=zhaf" class="text-decoration-none text-white">
+                    <div class="card member-card text-center h-100">
+                        <div class="member-img"><img src="images/zhaf.jpeg" alt="Zhafri"></div>
+                        <div class="card-footer bg-white border-0 text-dark"><strong>ZHAF</strong></div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-6 col-md-2">
+                <a href="details.html?user=dley" class="text-decoration-none text-white">
+                    <div class="card member-card text-center h-100">
+                        <div class="member-img"><img src="images/dley.jpeg" alt="Dley"></div>
+                        <div class="card-footer bg-white border-0 text-dark"><strong>DLEY</strong></div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-6 col-md-2">
+                <a href="details.html?user=zul" class="text-decoration-none text-white">
+                    <div class="card member-card text-center h-100">
+                        <div class="member-img"><img src="images/Gambar4.jpeg" alt="Zul"></div>
+                        <div class="card-footer bg-white border-0 text-dark"><strong>ZUL</strong></div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-6 col-md-2">
+                <a href="details.html?user=acap" class="text-decoration-none text-white">
+                    <div class="card member-card text-center h-100">
+                        <div class="member-img"><img src="images/acap.jpeg" alt="Acap"></div>
+                        <div class="card-footer bg-white border-0 text-dark"><strong>ACAP</strong></div>
+                    </div>
+                </a>
+            </div>
+            </div>
+
+        <div class="text-center mt-5">
+            <a href="details.html?user=team" class="btn btn-danger btn-pulse px-5 py-2 fw-bold">VIEW TEAM PROJECT</a>
+        </div>
+    </div>
+
+    <footer class="bg-black p-4 mt-5 border-top border-secondary">
+        <div class="container text-center">
+            <p class="mb-3 text-light opacity-75">Specializing in Frontend, Backend, and Cloud Systems.</p>
+            <div class="d-flex justify-content-center gap-3 mb-3">
+                <a href="#" class="text-white opacity-50 hover-opacity-100"><i class="fab fa-github fa-lg"></i></a>
+                <a href="#" class="text-white opacity-50 hover-opacity-100"><i class="fab fa-linkedin fa-lg"></i></a>
+                <a href="#" class="text-white opacity-50 hover-opacity-100"><i class="fas fa-envelope fa-lg"></i></a>
+            </div>
+            <small class="text-secondary">&copy; 2024 OGN Development Team. All rights reserved.</small>
+        </div>
+    </footer>
+
+</body>
+</html>
